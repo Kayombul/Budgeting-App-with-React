@@ -1,38 +1,84 @@
-.App {
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.app {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+  width: 400px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.balance {
+  font-size: 24px;
+  font-weight: bold;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.summary {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.income {
+  color: green;
+  font-weight: bold;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.expense {
+  color: red;
+  font-weight: bold;
+}
+
+.transaction-form {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+}
+
+.transaction-form input,
+.transaction-form button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+}
+
+.transaction-form button {
+  background: #007bff;
   color: white;
+  cursor: pointer;
 }
 
-.App-link {
-  color: #61dafb;
+.transaction-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.transaction-list li {
+  display: flex;
+  justify-content: space-between;
+  background: #f9f9f9;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.plus {
+  border-left: 4px solid green;
+}
+
+.minus {
+  border-left: 4px solid red;
 }
